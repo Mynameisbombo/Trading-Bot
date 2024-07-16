@@ -1,0 +1,6 @@
+
+yfinance
+alpaca-trade-api
+tensorflow
+scikit-learn
+schedule
